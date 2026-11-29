@@ -1,0 +1,301 @@
+TransactionID,ProductName,Category,StoreLocation,QuantitySold,UnitPrice,TransactionDate
+T0001,Laptop,Electronics,Kolkata,3,52193.81,2025-03-13
+T0002,Bluetooth Speaker,Electronics,Chennai,2,3257.92,2025-01-17
+T0003,Smartphone,Electronics,Hyderabad,2,18019.28,2025-01-14
+T0004,Sneakers,Clothing,Mumbai,7,2832.26,2025-10-29
+T0005,Smartphone,Electronics,Bengaluru,4,17424.9,2025-03-21
+T0006,Rice 5kg,Groceries,Mumbai,2,439.19,2025-07-03
+T0007,School Bag,Stationery,Chennai,1,1255.14,2025-10-02
+T0008,Mixer Grinder,Home & Kitchen,Hyderabad,9,3642.82,2025-11-18
+T0009,Sugar 1kg,Groceries,Kolkata,4,49.96,2025-01-24
+T0010,Jacket,Clothing,Delhi,2,3748.72,2025-02-21
+T0011,Wheat Flour 5kg,Groceries,Mumbai,11,341.38,2025-03-25
+T0012,Cooking Oil 1L,Groceries,Kolkata,11,171.61,2025-12-16
+T0013,Bluetooth Speaker,Electronics,Bengaluru,,2989.53,2025-05-06
+T0014,Water Purifier,Home & Kitchen,Kolkata,3,13174.86,2025-11-24
+T0015,Pen Set,Stationery,Bengaluru,11,144.73,2025-01-29
+T0016,Headphones,Electronics,Hyderabad,7,2383.87,2025-04-19
+T0017,Cooking Oil 1L,Groceries,Delhi,11,179.97,2025-11-26
+T0018,Jacket,Clothing,Hyderabad,3,3322.64,2025-10-15
+T0019,Sugar 1kg,Groceries,Mumbai,7,51.82,2025-07-24
+T0020,T-Shirt,Clothing,Chennai,9,599.22,2025-01-25
+T0021,T-Shirt,Clothing,Delhi,11,590.66,2025-02-02
+T0022,Bedsheet,Home & Kitchen,Chennai,8,905.24,2025-10-11
+T0023,Bluetooth Speaker,Electronics,Chennai,5,3371.9,2025-06-24
+T0024,Wheat Flour 5kg,Groceries,Hyderabad,3,317.04,2025-05-15
+T0025,Sneakers,Clothing,Kolkata,2,3222.31,2025-06-02
+T0026,Art Kit,Stationery,Hyderabad,4,651.4,2025-03-24
+T0027,Notebook Pack,Stationery,Chennai,10,241.21,2025-01-10
+T0028,Tea Powder 500g,Groceries,Chennai,4,237.01,2025-10-18
+T0029,Smart Watch,Electronics,Bengaluru,2,6573.58,2025-09-30
+T0030,Saree,Clothing,Hyderabad,9,3918.71,2025-09-28
+T0031,Pressure Cooker,Home & Kitchen,Bengaluru,9,2312.32,2025-12-20
+T0032,Wheat Flour 5kg,Groceries,Hyderabad,11,329.59,2025-08-13
+T0033,Mixer Grinder,Home & Kitchen,Chennai,4,3590.77,2025-06-23
+T0034,Art Kit,Stationery,Chennai,4,712.38,2025-01-04
+T0035,Smartphone,Electronics,Chennai,1,19459.51,2025-06-19
+T0036,Pen Set,Stationery,Hyderabad,5,155.07,2025-04-20
+T0037,Sneakers,Clothing,Delhi,10,2983.6,2025-08-31
+T0038,Jeans,Clothing,Delhi,2,,2025-07-01
+T0039,Water Purifier,Home & Kitchen,Chennai,1,12416.07,2025-11-27
+T0040,Smart Watch,Electronics,Bengaluru,12,5807.16,2025-02-25
+T0041,T-Shirt,Clothing,Bengaluru,9,593.83,2025-08-05
+T0042,Wheat Flour 5kg,Groceries,Delhi,4,343.97,2025-02-08
+T0043,Notebook Pack,Stationery,Chennai,1,257.61,2025-10-04
+T0044,Smartphone,Electronics,Bengaluru,2,17663.09,2025-09-04
+T0045,Mixer Grinder,Home & Kitchen,Mumbai,3,3708.02,2025-07-19
+T0046,Dinner Set,Home & Kitchen,Kolkata,7,2806.16,2025-10-12
+T0047,Pressure Cooker,Home & Kitchen,Hyderabad,4,2110.55,2025-01-30
+T0048,Notebook Pack,Stationery,Hyderabad,12,240.68,2025-01-26
+T0049,Bedsheet,Home & Kitchen,Chennai,9,838.34,2025-09-18
+T0050,Jeans,Clothing,Delhi,10,1644.47,2025-05-01
+T0051,Bluetooth Speaker,Electronics,Hyderabad,4,3250.51,2025-01-21
+T0052,Smart Watch,Electronics,Mumbai,11,6100.41,2025-09-25
+T0053,Cooking Oil 1L,Groceries,Mumbai,11,187.78,2025-05-03
+T0054,Pressure Cooker,Home & Kitchen,Mumbai,11,2264.02,2025-08-23
+T0055,Laptop,Electronics,Chennai,4,56332.75,2025-10-16
+T0056,Bluetooth Speaker,Electronics,Mumbai,4,3203.77,2025-03-09
+T0057,Smartphone,Electronics,Hyderabad,3,17225.95,2025-08-13
+T0058,Sugar 1kg,Groceries,Hyderabad,11,48.28,2025-12-08
+T0059,Rice 5kg,Groceries,,3,428.8,2025-02-24
+T0060,Pen Set,Stationery,Kolkata,5,143.45,2025-04-18
+T0061,Cooking Oil 1L,Groceries,Hyderabad,11,184.83,2025-05-16
+T0062,Dinner Set,Home & Kitchen,Mumbai,1,2479.84,2025-08-05
+T0063,Laptop,Electronics,Mumbai,3,57982.31,2025-11-23
+T0064,Saree,Clothing,Chennai,9,4372.76,2025-10-15
+T0065,Laptop,Electronics,Hyderabad,2,55501.49,2025-07-09
+T0066,Pen Set,Stationery,Mumbai,7,138.82,2025-06-07
+T0067,Headphones,Electronics,Chennai,4,2591.03,2025-12-08
+T0068,Sugar 1kg,Groceries,Bengaluru,7,52.55,2025-03-21
+T0069,T-Shirt,Clothing,Delhi,7,542.97,2025-06-20
+T0070,Jacket,Clothing,Delhi,3,3701.16,2025-02-25
+T0071,Smart Watch,Electronics,Mumbai,4,5639.49,2025-08-24
+T0072,Cooking Oil 1L,Groceries,Delhi,4,162.85,2025-04-09
+T0073,Tea Powder 500g,Groceries,Mumbai,2,284.28,2025-05-23
+T0074,Calculator,Stationery,Mumbai,11,1041.42,2025-10-02
+T0075,Laptop,Electronics,Chennai,3,51464.25,2025-05-16
+T0076,Bluetooth Speaker,Electronics,Delhi,7,3101.24,2025-06-10
+T0077,Art Kit,Stationery,Bengaluru,2,683.93,2025-10-23
+T0078,Rice 5kg,Groceries,Hyderabad,12,444.25,2025-09-24
+T0079,Jacket,Clothing,Mumbai,7,3198.98,2025-12-07
+T0080,School Bag,Stationery,Hyderabad,11,1283.52,2025-06-03
+T0081,Wheat Flour 5kg,Groceries,Hyderabad,6,313.75,2025-06-01
+T0082,T-Shirt,Clothing,Kolkata,7,619.79,2025-07-14
+T0083,Sneakers,Clothing,Chennai,10,2880.57,2025-10-08
+T0084,Tea Powder 500g,Groceries,Hyderabad,4,256.35,2025-10-24
+T0085,Wheat Flour 5kg,Groceries,Hyderabad,8,316.3,2025-04-20
+T0086,Pressure Cooker,Home & Kitchen,Kolkata,11,2017.31,2025-09-21
+T0087,School Bag,Stationery,Kolkata,2,1276.42,2025-05-01
+T0088,Cooking Oil 1L,Groceries,Bengaluru,4,167.3,2025-01-24
+T0089,Bedsheet,Home & Kitchen,Hyderabad,2,891.97,2025-11-19
+T0090,Saree,Clothing,Kolkata,8,4115.71,2025-03-17
+T0091,Laptop,Electronics,Hyderabad,4,51907.25,2025-12-23
+T0092,Mixer Grinder,Home & Kitchen,Delhi,-3,3609.39,2025-03-04
+T0093,Saree,Clothing,Hyderabad,11,4226.15,2025-10-14
+T0094,Wheat Flour 5kg,Groceries,Delhi,10,340.16,2025-09-16
+T0095,Calculator,Stationery,Delhi,3,996.29,2025-09-01
+T0096,Cooking Oil 1L,Groceries,Delhi,11,171.98,2025-09-24
+T0097,Jacket,Clothing,Bengaluru,8,3204.24,2025-05-27
+T0098,Tea Powder 500g,Groceries,Bengaluru,6,280.44,2025-02-11
+T0099,T-Shirt,Clothing,Bengaluru,7,623.27,2025-12-28
+T0100,Smart Watch,Electronics,Delhi,7,5797.06,2025-08-27
+T0101,Smartphone,Electronics,Kolkata,4,17602.12,2025-10-27
+T0102,Bluetooth Speaker,Electronics,Mumbai,7,3185.27,2025-06-30
+T0103,Water Purifier,Home & Kitchen,Delhi,2,11971.75,2025-05-20
+T0104,Mixer Grinder,Home & Kitchen,Delhi,7,3675.46,2025-12-14
+T0105,Saree,Clothing,Chennai,3,4603.81,2025-10-01
+T0106,Bedsheet,Home & Kitchen,Kolkata,10,929.34,2025-02-12
+T0107,Pressure Cooker,Home & Kitchen,Delhi,8,2059.96,2025-05-14
+T0108,Cooking Oil 1L,Groceries,Mumbai,8,173.77,2025-07-14
+T0109,Dinner Set,Home & Kitchen,Chennai,2,2683.97,2025-10-04
+T0110,Cooking Oil 1L,Groceries,Chennai,11,164.47,2025-11-30
+T0111,Smartphone,Electronics,Bengaluru,2,19221.22,2025-11-15
+T0112,T-Shirt,Clothing,Bengaluru,8,620.34,2025-10-16
+T0113,Dinner Set,Home & Kitchen,Kolkata,6,2520.61,2025-11-07
+T0114,Smartphone,Electronics,Mumbai,3,16589.16,2025-01-14
+T0115,Calculator,Stationery,Chennai,7,1033.88,2025-04-12
+T0116,Pen Set,Stationery,Kolkata,2,155.92,2025-06-04
+T0117,Notebook Pack,Stationery,Hyderabad,10,264.13,2025-06-27
+T0118,Dinner Set,Home & Kitchen,Chennai,2,2703.22,2025-06-24
+T0119,Water Purifier,Home & Kitchen,Kolkata,1,11840.46,2025-07-05
+T0120,Pressure Cooker,Home & Kitchen,Kolkata,7,2057.5,2025-09-25
+T0121,Sugar 1kg,Groceries,Delhi,9,-150.00,2025-08-27
+T0122,School Bag,Stationery,Mumbai,6,1284.41,2025-02-14
+T0123,Pressure Cooker,Home & Kitchen,Delhi,8,2230.73,2025-12-09
+T0124,Rice 5kg,Groceries,Delhi,8,481.59,2025-04-04
+T0125,Jacket,Clothing,Kolkata,5,3388.24,2025-11-02
+T0126,Sugar 1kg,Groceries,Chennai,1,48.16,2025-04-08
+T0127,Saree,Clothing,Kolkata,8,4246.35,2025-05-04
+T0128,Water Purifier,Home & Kitchen,Mumbai,4,12703.04,2025-02-17
+T0129,Saree,Clothing,Hyderabad,12,3984.38,2025-12-06
+T0130,Wheat Flour 5kg,Groceries,Kolkata,9,321.98,2025-08-06
+T0131,School Bag,Stationery,Mumbai,6,1248.69,2025-05-19
+T0132,Cooking Oil 1L,Groceries,Chennai,2,187.97,2025-06-11
+T0133,Pen Set,Stationery,Mumbai,4,141.49,2025-09-05
+T0134,Art Kit,Stationery,Bengaluru,10,669.62,2025-02-21
+T0135,Cooking Oil 1L,Groceries,Kolkata,6,168.46,2025-01-08
+T0136,Pen Set,Stationery,Hyderabad,5,136.37,2025-01-28
+T0137,Cooking Oil 1L,Groceries,Chennai,11,193.26,2025-09-09
+T0138,Bluetooth Speaker,Electronics,Mumbai,5,3180.41,2025-08-14
+T0139,Jeans,Clothing,Chennai,5,1958.78,2025-09-02
+T0140,Smart Watch,Electronics,Kolkata,8,5488.9,2025-11-19
+T0141,Smartphone,Electronics,Chennai,2,19120.11,2025-06-05
+T0142,Jeans,Clothing,Hyderabad,9,1895.2,2025-11-07
+T0143,Pen Set,Stationery,Mumbai,9,146.41,2025-08-15
+T0144,Calculator,Stationery,Hyderabad,5,963.04,2025-01-31
+T0145,Smartphone,Electronics,Bengaluru,2,17152.73,2025-02-11
+T0146,T-Shirt,Clothing,Delhi,9,549.01,2025-01-02
+T0147,Bedsheet,Home & Kitchen,Mumbai,8,862.43,2025-04-29
+T0148,Wheat Flour 5kg,Groceries,Kolkata,2,331.99,2025-05-16
+T0149,Pen Set,Stationery,Kolkata,7,138.44,2025-04-26
+T0150,Jacket,Clothing,Mumbai,3,3199.99,2025-03-26
+T0151,Art Kit,Stationery,Kolkata,5,691.48,
+T0152,Wheat Flour 5kg,Groceries,Delhi,5,320.03,2025-09-10
+T0153,Bluetooth Speaker,Electronics,Hyderabad,1,3449.23,2025-06-15
+T0154,Rice 5kg,Groceries,Hyderabad,2,425.6,2025-12-12
+T0155,Notebook Pack,Stationery,Chennai,11,266.07,2025-10-23
+T0156,Saree,Clothing,Bengaluru,9,4327.27,2025-05-23
+T0157,Calculator,Stationery,Delhi,11,1009.71,2025-02-16
+T0158,Wheat Flour 5kg,Groceries,Bengaluru,6,308.55,2025-02-23
+T0159,Wheat Flour 5kg,Groceries,Delhi,12,319.71,2025-12-06
+T0160,Notebook Pack,Stationery,Mumbai,8,229.4,2025-05-10
+T0161,Smart Watch,Electronics,Kolkata,9,6389.91,2025-01-01
+T0162,Calculator,Stationery,Mumbai,7,865.3,2025-09-23
+T0163,Calculator,Stationery,Bengaluru,11,938.99,2025-01-27
+T0164,Sugar 1kg,Groceries,Kolkata,3,52.11,2025-08-13
+T0165,Mixer Grinder,Home & Kitchen,Bengaluru,1,4159.59,2025-11-08
+T0166,Jacket,Clothing,Chennai,9,3159.57,2025-07-28
+T0167,Jeans,Clothing,Bengaluru,8,1960.94,2025-11-28
+T0168,Dinner Set,Home & Kitchen,Delhi,9,2810.92,2025-08-01
+T0169,Pressure Cooker,Home & Kitchen,Bengaluru,8,2222.56,2025-07-16
+T0170,Art Kit,Stationery,Mumbai,12,753.11,2025-02-05
+T0171,Dinner Set,Home & Kitchen,Mumbai,9,2574.27,2025-01-02
+T0172,Sugar 1kg,Groceries,Bengaluru,10,52.79,2025-09-08
+T0173,Bedsheet,Home & Kitchen,Hyderabad,8,872.12,2025-10-10
+T0174,Water Purifier,Home & Kitchen,Bengaluru,3,12887.04,2025-12-24
+T0175,Calculator,Stationery,Chennai,4,1017.64,2025-07-30
+T0176,,Groceries,Delhi,12,346.46,2025-07-15
+T0177,Saree,Clothing,Mumbai,1,3886.05,2025-10-30
+T0178,Smart Watch,Electronics,Chennai,2,6031.14,2025-08-22
+T0179,Saree,Clothing,Delhi,11,4594.76,2025-02-08
+T0180,Tea Powder 500g,Groceries,Chennai,10,270.02,2025-11-29
+T0181,Sugar 1kg,Groceries,Kolkata,7,52.36,2025-11-17
+T0182,Bedsheet,Home & Kitchen,Kolkata,1,921.14,2025-05-01
+T0183,Cooking Oil 1L,Groceries,Kolkata,12,165.25,2025-02-20
+T0184,Smart Watch,Electronics,Chennai,3,6232.8,2025-01-15
+T0185,Rice 5kg,Groceries,Bengaluru,5,437.26,2025-08-09
+T0186,Sneakers,Clothing,Bengaluru,7,3039.56,2025-04-03
+T0187,Jeans,Clothing,Kolkata,10,1933.5,2025-11-14
+T0188,Saree,Clothing,Kolkata,10,3900.22,2025-08-25
+T0189,Wheat Flour 5kg,Groceries,Mumbai,5,330.68,2025-08-27
+T0190,Pen Set,Stationery,Hyderabad,2,148.25,2025-06-26
+T0191,Wheat Flour 5kg,Groceries,Bengaluru,12,304.01,2025-06-04
+T0192,Water Purifier,Home & Kitchen,Mumbai,1,11369.29,2025-10-20
+T0193,School Bag,Stationery,Delhi,12,1150.86,2025-12-04
+T0194,Rice 5kg,Groceries,Hyderabad,10,482.86,2025-01-26
+T0195,Dinner Set,Home & Kitchen,Bengaluru,4,2757.82,2025-06-30
+T0196,Sneakers,Clothing,Kolkata,5,3106.66,2025-12-04
+T0197,Jeans,Clothing,Delhi,11,1852.68,2025-06-08
+T0198,Bluetooth Speaker,Electronics,Mumbai,6,3348.71,2025-02-16
+T0199,Wheat Flour 5kg,Groceries,Mumbai,3,300.85,2025-10-04
+T0200,Art Kit,Stationery,Delhi,5,746.27,2025-05-12
+T0201,Tea Powder 500g,Groceries,Bengaluru,2,258.35,2025-02-08
+T0202,Saree,Clothing,Chennai,9,4087.25,2025-07-22
+T0203,Sugar 1kg,Groceries,Kolkata,2,47.57,2025-12-11
+T0204,Sugar 1kg,Groceries,Chennai,abc,51.1,2025-07-10
+T0205,Saree,Clothing,Mumbai,1,4300.42,2025-10-15
+T0206,Pen Set,Stationery,Kolkata,11,136.9,2025-08-26
+T0207,Wheat Flour 5kg,Groceries,Mumbai,2,296.95,2025-01-20
+T0208,Mixer Grinder,Home & Kitchen,Bengaluru,2,3598.45,2025-10-03
+T0209,Water Purifier,Home & Kitchen,Hyderabad,3,12409.17,2025-12-23
+T0210,Bedsheet,Home & Kitchen,Kolkata,12,940.79,2025-08-01
+T0211,Smart Watch,Electronics,Chennai,10,5889.74,2025-05-24
+T0212,Cooking Oil 1L,Groceries,Mumbai,8,178.01,2025-05-01
+T0213,Headphones,Electronics,Mumbai,9,2700.85,2025-11-27
+T0214,Smart Watch,Electronics,Delhi,5,5627.77,2025-03-04
+T0215,Smartphone,Electronics,Bengaluru,1,16382.08,2025-06-20
+T0216,Sneakers,Clothing,Bengaluru,4,2741.17,2025-10-11
+T0217,Pen Set,Stationery,Hyderabad,4,144.86,2025-03-17
+T0218,Headphones,Electronics,Mumbai,3,2743.76,2025-10-04
+T0219,Jeans,Clothing,Chennai,11,1931.92,2025-03-09
+T0220,Cooking Oil 1L,Groceries,Mumbai,10,173.66,2025-03-31
+T0221,Smartphone,Electronics,Delhi,4,18093.91,2025-02-02
+T0222,Dinner Set,Home & Kitchen,Hyderabad,9,2750.58,2025-08-20
+T0223,Sneakers,Clothing,Hyderabad,1,3136.35,2025-12-04
+T0224,Wheat Flour 5kg,Groceries,Delhi,11,349.7,2025-02-01
+T0225,Water Purifier,Home & Kitchen,Chennai,1,11976.65,2025-08-16
+T0226,Headphones,Electronics,Mumbai,10,2324.17,2025-03-06
+T0227,Art Kit,Stationery,Hyderabad,9,729.7,2025-07-15
+T0228,School Bag,Stationery,Chennai,8,1201.33,2025-08-09
+T0229,Bluetooth Speaker,Electronics,Delhi,12,3433.92,2025-08-09
+T0230,Saree,Clothing,Delhi,6,4475.03,2025-07-24
+T0231,Headphones,Electronics,Mumbai,7,2406.26,2025-05-11
+T0232,Saree,Clothing,Chennai,2,3856.63,2025-02-13
+T0233,Mixer Grinder,Home & Kitchen,Hyderabad,12,3981.48,2025-03-08
+T0234,Bluetooth Speaker,Electronics,Chennai,9,3239.48,2025-12-10
+T0235,Dinner Set,Home & Kitchen,Kolkata,11,2938.21,2025-08-05
+T0236,Headphones,Electronics,Hyderabad,10,2406.22,2025-02-23
+T0237,Pen Set,Stationery,Chennai,3,154.7,2025-04-25
+T0238,Sugar 1kg,Groceries,Hyderabad,6,44.3,2025-05-23
+T0239,Saree,Clothing,Hyderabad,9,4598.62,2025-11-15
+T0240,Notebook Pack,Stationery,Mumbai,10,271.45,2025-12-22
+T0241,Smartphone,Electronics,Mumbai,3,18729.72,2025-13-45
+T0242,Rice 5kg,Groceries,Kolkata,3,483.29,2025-10-17
+T0243,Mixer Grinder,Home & Kitchen,Chennai,3,3983.14,2025-01-16
+T0244,Pen Set,Stationery,Bengaluru,7,147.59,2025-06-24
+T0245,Tea Powder 500g,Groceries,Hyderabad,12,250.87,2025-10-18
+T0246,Laptop,Electronics,Chennai,2,51231.51,2025-11-13
+T0247,Headphones,Electronics,Hyderabad,8,2580.97,2025-09-06
+T0248,Water Purifier,Home & Kitchen,Chennai,3,11317.37,2025-09-20
+T0249,Wheat Flour 5kg,Groceries,Hyderabad,2,306.13,2025-12-14
+T0250,Bedsheet,Home & Kitchen,Delhi,11,865.52,2025-04-23
+T0251,Notebook Pack,Stationery,Bengaluru,1,235.22,2025-04-19
+T0252,Tea Powder 500g,Groceries,Kolkata,6,240.24,2025-09-12
+T0253,Pressure Cooker,Home & Kitchen,Bengaluru,3,2147.29,2025-12-27
+T0254,Art Kit,Stationery,Delhi,11,742.87,2025-02-06
+T0255,Smart Watch,Electronics,Mumbai,1,5951.71,2025-02-09
+T0256,Calculator,Stationery,Delhi,10,931.84,2025-11-24
+T0257,Rice 5kg,Groceries,Bengaluru,7,406.88,2025-06-16
+T0258,Calculator,Stationery,Delhi,12,1029.76,2025-02-15
+T0259,Smartphone,Electronics,Chennai,4,18319.94,2025-09-26
+T0260,Dinner Set,Home & Kitchen,Bengaluru,12,2613.34,2025-06-20
+T0261,Bluetooth Speaker,Electronics,Bengaluru,11,2952.98,2025-09-19
+T0262,Tea Powder 500g,Groceries,Bengaluru,12,283.83,2025-11-27
+T0263,Jeans,Clothing,Hyderabad,3,1712.15,2025-03-30
+T0264,Jeans,Clothing,Delhi,3,1962.47,2025-11-18
+T0265,Bedsheet,Home & Kitchen,Kolkata,10,890.8,2025-10-17
+T0266,School Bag,Stationery,Chennai,11,1155.87,2025-08-14
+T0267,Water Purifier,Home & Kitchen,Chennai,3,,2025-10-30
+T0268,Sugar 1kg,Groceries,Chennai,2,46.18,2025-08-20
+T0269,Headphones,Electronics,Hyderabad,5,2288.37,2025-02-16
+T0270,Art Kit,Stationery,Kolkata,7,694.78,2025-10-11
+T0271,Smart Watch,Electronics,Hyderabad,10,6182.2,2025-06-14
+T0272,Bedsheet,Home & Kitchen,Chennai,3,982.39,2025-08-19
+T0273,Rice 5kg,Groceries,Bengaluru,9,463.15,2025-01-21
+T0274,Water Purifier,Home & Kitchen,Delhi,2,11673.36,2025-05-25
+T0275,Dinner Set,Home & Kitchen,Kolkata,11,2752.86,2025-11-20
+T0276,Rice 5kg,Groceries,Delhi,6,413.51,2025-12-14
+T0277,Tea Powder 500g,Groceries,Bengaluru,12,278.28,2025-11-05
+T0278,Rice 5kg,Groceries,Mumbai,10,464.73,2025-06-29
+T0279,Pressure Cooker,Home & Kitchen,Mumbai,10,2291.89,2025-02-13
+T0280,Calculator,Stationery,Kolkata,11,1005.42,2025-03-07
+T0281,Notebook Pack,Stationery,Mumbai,11,258.52,2025-09-18
+T0282,Headphones,Electronics,Mumbai,5,2340.13,2025-04-20
+T0283,Pressure Cooker,Home & Kitchen,Chennai,4,2419.99,2025-03-21
+T0284,Rice 5kg,Groceries,Chennai,9,474.38,2025-09-27
+T0285,Sugar 1kg,Groceries,Bengaluru,3,48.93,2025-03-20
+T0286,Sneakers,Clothing,Delhi,3,3132.71,2025-01-23
+T0287,Cooking Oil 1L,Groceries,Bengaluru,8,183.98,2025-08-18
+T0288,Pen Set,Stationery,Bengaluru,5,163.97,2025-08-29
+T0289,Sugar 1kg,Groceries,Delhi,8,47.63,2025-05-25
+T0290,Art Kit,Stationery,Hyderabad,7,765.28,2025-04-13
+T0291,Jacket,Clothing,Hyderabad,1,3598.83,2025-07-10
+T0292,Bluetooth Speaker,Electronics,Mumbai,2,3062.44,2025-03-24
+T0293,Bedsheet,Home & Kitchen,Bengaluru,3,959.59,2025-02-16
+T0294,Dinner Set,Home & Kitchen,Hyderabad,1,2654.04,2025-07-22
+T0295,Cooking Oil 1L,Groceries,Bengaluru,7,197.8,2025-07-11
+T0296,Headphones,Electronics,Mumbai,2,2669.59,2025-11-29
+T0297,T-Shirt,Clothing,Kolkata,1,574.43,2025-08-30
+T0298,Saree,Clothing,Chennai,8,4296.89,2025-02-10
+T0299,Cooking Oil 1L,Groceries,Hyderabad,3,181.76,2025-11-08
+T0300,Mixer Grinder,Home & Kitchen,Chennai,5,3600.61,2025-03-04
